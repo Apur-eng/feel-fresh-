@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feel Fresh Cafe — Cold Coffee & Refreshing Drinks | Lucknow</title>
+  <meta name="description" content="Feel Fresh Cafe near Ghantaghar, Lucknow. Sip India's best cold coffee under the iconic Clock Tower. Open till 1 AM. ₹1–200." />
+  <meta name="keywords" content="Feel Fresh Cafe, cold coffee Lucknow, cafe near Chota Imambara, Husainabad cafe, Ghantaghar drinks" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner container">
+      <a href="#hero" class="nav-logo" aria-label="Feel Fresh Cafe home">
+        <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M11 22c0-4.5 3-9 7-9s7 4.5 7 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M18 13v-3M15 11l1.5 2M21 11l-1.5 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Feel Fresh</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="tel:+917007532748" class="btn btn-primary nav-cta" id="nav-cta-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Now
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════ HERO ══════════════════════════════ -->
+  <section id="hero" class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg">
+      <img src="photo_shake_hero.png" alt="Signature cold coffee at Feel Fresh Cafe neon sign" class="hero-img" fetchpriority="high" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content container">
+      <div class="hero-badge reveal">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="star-icon" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        4.3 on Google · 56 Reviews
+      </div>
+      <h1 id="hero-title" class="hero-title reveal">
+        Sip Something<br /><em>Unforgettable.</em>
+      </h1>
+      <p class="hero-subtitle reveal">Lucknow's favourite cold coffee stop — steps from<br />the iconic Ghantaghar Clock Tower.</p>
+      <div class="hero-actions reveal">
+        <a href="tel:+917007532748" class="btn btn-hero-primary" id="hero-call-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+        <a href="#menu" class="btn btn-hero-secondary" id="hero-menu-btn">View Menu</a>
+      </div>
+      <div class="hero-meta reveal">
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Open until 1 AM
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          ₹1 – ₹200 per person
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Husainabad, Lucknow
+        </span>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll" aria-label="Scroll to about section">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ═════════════════════════════ -->
+  <section id="about" class="section about-section" aria-labelledby="about-title">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="section-label reveal">Our Story</span>
+        <h2 id="about-title" class="section-title reveal">A Sip of Lucknow's<br/>Soul, Since Day One.</h2>
+        <p class="about-body reveal">
+          Nestled opposite the historic Chota Imambara and steps from the iconic Ghantaghar, Feel Fresh Cafe is where Lucknow comes to breathe. We've been serving rich, made-to-order cold coffees and refreshing drinks to locals, students, and travellers — all at prices that never surprise.
+        </p>
+        <p class="about-body reveal">
+          No pretense. No overpriced menus. Just genuinely good drinks, served with a smile, in one of the city's most beautiful corners.
+        </p>
+        <div class="about-stats reveal">
+          <div class="stat">
+            <span class="stat-number">56+</span>
+            <span class="stat-label">Happy Reviews</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">4.3</span>
+            <span class="stat-label">Google Rating</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">₹200</span>
+            <span class="stat-label">Max per Person</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-image reveal">
+        <img src="photo_interior.png" alt="Inside Feel Fresh Cafe with neon sign and Pepsi fridge" loading="lazy" />
+        <div class="about-badge">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <strong>4.3</strong>
+          <small>Google</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ MENU ═══════════════════════════ -->
+  <section id="menu" class="section menu-section" aria-labelledby="menu-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal">Our Menu</span>
+        <h2 id="menu-title" class="section-title reveal">Every Sip, Every Flavour</h2>
+        <p class="section-subtitle reveal">Over 40 drinks. All freshly made. Starting from just ₹50.</p>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+        <button class="menu-tab active" data-tab="cocktails" role="tab" aria-selected="true" id="tab-cocktails">Standard Cocktails</button>
+        <button class="menu-tab" data-tab="premium-cocktails" role="tab" aria-selected="false" id="tab-premium-cocktails">Premium Cocktails</button>
+        <button class="menu-tab" data-tab="shakes" role="tab" aria-selected="false" id="tab-shakes">Standard Shakes</button>
+        <button class="menu-tab" data-tab="premium-shakes" role="tab" aria-selected="false" id="tab-premium-shakes">Premium Shakes</button>
+      </div>
+
+      <!-- Standard Cocktails -->
+      <div class="menu-panel active" id="tab-panel-cocktails" role="tabpanel" aria-labelledby="tab-cocktails">
+        <div class="menu-item-grid">
+          <div class="menu-item"><span class="mi-name">Virgin Mojito <em class="mi-note">Most Preferred</em></span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Bluecuraco</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Greenmint</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Blueberry</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Cranberry</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Pineapple</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Strawberry</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Kalakhatta</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Passion Fruit</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Blood Orange</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Litchi</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Watermelon</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Mango</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Grenadine</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Aampanna</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Sikanji</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Peach</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Triple Sec</span><span class="mi-price">₹50</span></div>
+        </div>
+        <div class="menu-photo-strip">
+          <img src="photo_red_green_drinks.png" alt="Colourful cocktails at Feel Fresh Cafe" loading="lazy"/>
+        </div>
+      </div>
+
+      <!-- Premium Cocktails -->
+      <div class="menu-panel" id="tab-panel-premium-cocktails" role="tabpanel" aria-labelledby="tab-premium-cocktails">
+        <div class="menu-item-grid">
+          <div class="menu-item menu-item--highlight"><span class="mi-name">Zooks Virgin Mojito Monin</span><span class="mi-price">₹100</span></div>
+          <div class="menu-item menu-item--highlight"><span class="mi-name">Zooks Blue Lagoon Monin</span><span class="mi-price">₹100</span></div>
+          <div class="menu-item"><span class="mi-name">Virgin Mojito with Red Bull</span><span class="mi-price">₹170</span></div>
+          <div class="menu-item"><span class="mi-name">Virgin Mojito with Hell</span><span class="mi-price">₹110</span></div>
+          <div class="menu-item"><span class="mi-name">Bluecuraco with Redbull</span><span class="mi-price">₹170</span></div>
+          <div class="menu-item menu-item--highlight"><span class="mi-name">Zooks Greenapple Monin</span><span class="mi-price">₹100</span></div>
+          <div class="menu-item"><span class="mi-name">Bluecuraco with Hell</span><span class="mi-price">₹110</span></div>
+        </div>
+        <div class="menu-photo-strip">
+          <img src="photo_cold_coffee_neon.png" alt="Premium drinks at Feel Fresh Cafe" loading="lazy"/>
+        </div>
+      </div>
+
+      <!-- Standard Shakes -->
+      <div class="menu-panel" id="tab-panel-shakes" role="tabpanel" aria-labelledby="tab-shakes">
+        <div class="menu-item-grid">
+          <div class="menu-item menu-item--highlight"><span class="mi-name">Cold Coffee with Ice-cream <em class="mi-note">Best Seller</em></span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Butterscotch</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Blackcurrant</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Mix Fruit</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Strawberry</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Litchi</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Kesar Badam</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Vanilla</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Hazelnut</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Pineapple</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Peach</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Banana</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Kesar Pista</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Mango</span><span class="mi-price">₹50</span></div>
+          <div class="menu-item"><span class="mi-name">Kiwi</span><span class="mi-price">₹70</span></div>
+          <div class="menu-item"><span class="mi-name">Khajoor</span><span class="mi-price">₹80</span></div>
+        </div>
+        <div class="menu-photo-strip">
+          <img src="photo_shake_neon.png" alt="Creamy shake at Feel Fresh Cafe" loading="lazy"/>
+        </div>
+      </div>
+
+      <!-- Premium Shakes -->
+      <div class="menu-panel" id="tab-panel-premium-shakes" role="tabpanel" aria-labelledby="tab-premium-shakes">
+        <div class="menu-item-grid">
+          <div class="menu-item menu-item--highlight"><span class="mi-name">KitKat <em class="mi-note">Most Demanded</em></span><span class="mi-price">₹99</span></div>
+          <div class="menu-item"><span class="mi-name">Oreo Shake</span><span class="mi-price">₹99</span></div>
+          <div class="menu-item"><span class="mi-name">Blueberry</span><span class="mi-price">₹99</span></div>
+          <div class="menu-item"><span class="mi-name">Green Apple</span><span class="mi-price">₹99</span></div>
+          <div class="menu-item menu-item--premium"><span class="mi-name">Ferrero</span><span class="mi-price">₹220</span></div>
+        </div>
+        <div class="menu-photo-strip">
+          <img src="photo_shake_hero.png" alt="Premium chocolate shake at Feel Fresh Cafe" loading="lazy"/>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ REVIEWS ═══════════════════════ -->
+  <section id="reviews" class="section reviews-section" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal">Google Reviews</span>
+        <h2 id="reviews-title" class="section-title reveal">What Our Guests Say</h2>
+        <div class="rating-summary reveal" aria-label="Overall rating: 4.3 out of 5">
+          <div class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" class="star-half"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <span class="rating-score">4.3</span>
+          <span class="rating-count">56 reviews on Google Maps</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+
+        <article class="review-card reveal" role="article">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="--hue: 220;" aria-hidden="true">AA</div>
+            <div>
+              <strong class="reviewer-name">Ashab Ahmad</strong>
+              <span class="reviewer-badge">Local Guide · 27 reviews</span>
+            </div>
+          </div>
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote class="review-text">"Cold coffee taste very delicious. Reasonable price with delicious taste — genuinely one of the best I've had."</blockquote>
+          <time class="review-time">2 months ago</time>
+        </article>
+
+        <article class="review-card reveal" role="article">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="--hue: 30;" aria-hidden="true">MR</div>
+            <div>
+              <strong class="reviewer-name">Mohammad Rahil</strong>
+              <span class="reviewer-badge">Local Guide · 45 reviews</span>
+            </div>
+          </div>
+          <div class="review-stars" aria-label="4 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote class="review-text">"Every shake, drink, and coffee is available at the least price. A true value spot in Lucknow — pro tip, go on a weekday."</blockquote>
+          <time class="review-time">A year ago</time>
+        </article>
+
+        <article class="review-card reveal" role="article">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="--hue: 150;" aria-hidden="true">HE</div>
+            <div>
+              <strong class="reviewer-name">Haidar Explohills</strong>
+              <span class="reviewer-badge">Local Guide · 145 reviews</span>
+            </div>
+          </div>
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote class="review-text">"Feel Fresh Cafe offers a delightful delivery service featuring cold coffee and a variety of snacks. Their cold coffee is known for its rich taste — perfect for the historic neighbourhood."</blockquote>
+          <time class="review-time">A year ago</time>
+        </article>
+
+        <article class="review-card reveal" role="article">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="--hue: 340;" aria-hidden="true">NK</div>
+            <div>
+              <strong class="reviewer-name">Night Traveller</strong>
+              <span class="reviewer-badge">Verified Visit</span>
+            </div>
+          </div>
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote class="review-text">"Strolling the late-night streets of Lucknow near Ghantaghar with a Feel Fresh cold coffee — the rich aroma complementing the calm ambiance. Absolutely magical."</blockquote>
+          <time class="review-time">A year ago</time>
+        </article>
+
+      </div>
+
+      <div class="reviews-cta reveal">
+        <a href="https://maps.app.goo.gl/EoGFPMDxAX8tjgBM9" class="btn btn-outline" target="_blank" rel="noopener noreferrer" id="google-reviews-btn">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+            <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+            <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+            <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+          </svg>
+          View All 56 Reviews on Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ GALLERY ════════════════════════ -->
+  <section id="gallery" class="section gallery-section" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal">Gallery</span>
+        <h2 id="gallery-title" class="section-title reveal">Freshness, Served Daily</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--large reveal">
+          <img src="photo_shake_hero.png" alt="Signature chocolate shake with Feel Fresh neon sign" loading="lazy" />
+          <div class="gallery-overlay"><span>Signature Shake</span></div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="photo_red_green_drinks.png" alt="Colourful virgin cocktails at Feel Fresh Cafe" loading="lazy" />
+          <div class="gallery-overlay"><span>Virgin Cocktails</span></div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="photo_cold_coffee_neon.png" alt="Cold coffee cups in front of Feel Fresh neon sign" loading="lazy" />
+          <div class="gallery-overlay"><span>Cold Coffees</span></div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="photo_shake_neon.png" alt="Creamy shake with Feel Fresh neon" loading="lazy" />
+          <div class="gallery-overlay"><span>Premium Shakes</span></div>
+        </div>
+        <div class="gallery-item gallery-item--wide reveal">
+          <img src="photo_bar_counter.png" alt="Feel Fresh Cafe bar counter with neon sign and syrups" loading="lazy" />
+          <div class="gallery-overlay"><span>The Bar — Stocked & Ready</span></div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="photo_interior.png" alt="Inside Feel Fresh Cafe" loading="lazy" />
+          <div class="gallery-overlay"><span>Our Vibe</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ LOCATION & CONTACT ════════════ -->
+  <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-label reveal">Find Us</span>
+        <h2 id="contact-title" class="section-title reveal">Visit Us in<br/>Husainabad</h2>
+
+        <ul class="contact-list reveal" aria-label="Contact information">
+          <li>
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>Address</strong>
+              <address>Clock Tower, Opp. Chota Imambara,<br/>Husainabad, Lucknow,<br/>Uttar Pradesh 226003</address>
+            </div>
+          </li>
+          <li>
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <strong>Phone</strong>
+              <a href="tel:+917007532748" class="contact-link" id="contact-phone-link">+91 70075 32748</a>
+            </div>
+          </li>
+          <li>
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong>Hours</strong>
+              <p>Open daily · Closes at <strong>1:00 AM</strong></p>
+              <p class="hours-note">Busiest on weekends & evenings</p>
+            </div>
+          </li>
+          <li>
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <strong>Price Range</strong>
+              <p>₹1 – ₹200 per person</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="service-badges reveal">
+          <span class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Dine-In
+          </span>
+          <span class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+            Takeaway
+          </span>
+          <span class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            Delivery
+          </span>
+        </div>
+      </div>
+
+      <div class="contact-map reveal">
+        <div class="map-container" role="region" aria-label="Map showing Feel Fresh Cafe location">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.5!2d80.9147!3d26.8720!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399957fe48c4d94d%3A0xb6dbab3ae2640e22!2sFeel%20Fresh%20Cafe!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Feel Fresh Cafe location on Google Maps">
+          </iframe>
+        </div>
+        <a href="https://maps.app.goo.gl/EoGFPMDxAX8tjgBM9" class="btn btn-primary map-dir-btn" target="_blank" rel="noopener noreferrer" id="directions-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          Get Directions
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CTA ═══════════════════════════ -->
+  <section class="cta-section" aria-labelledby="cta-title">
+    <div class="container cta-inner">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <h2 id="cta-title" class="cta-title reveal">Your Next Favourite<br/>Drink is Waiting.</h2>
+      <p class="cta-subtitle reveal">Open till 1 AM. Right by the Clock Tower. Starting from ₹30.</p>
+      <div class="cta-actions reveal">
+        <a href="tel:+917007532748" class="btn btn-hero-primary" id="cta-call-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+        <a href="https://maps.app.goo.gl/EoGFPMDxAX8tjgBM9" class="btn btn-outline btn-outline-white" target="_blank" rel="noopener noreferrer" id="cta-directions-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Visit Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo footer-logo">
+          <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M11 22c0-4.5 3-9 7-9s7 4.5 7 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M18 13v-3M15 11l1.5 2M21 11l-1.5 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>Feel Fresh Cafe</span>
+        </a>
+        <p class="footer-tagline">Sip something unforgettable.<br/>Near Ghantaghar, Lucknow.</p>
+      </div>
+      <div class="footer-links">
+        <nav aria-label="Footer navigation">
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-contact">
+        <a href="tel:+917007532748" class="footer-phone" id="footer-phone-link">+91 70075 32748</a>
+        <address class="footer-address">Clock Tower, Opp. Chota Imambara<br/>Husainabad, Lucknow – 226003</address>
+        <div class="footer-social" aria-label="Social links">
+          <a href="https://maps.app.goo.gl/EoGFPMDxAX8tjgBM9" target="_blank" rel="noopener noreferrer" aria-label="Google Maps" id="footer-google-maps-link" class="social-link">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Feel Fresh Cafe · Lucknow. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/917007532748" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" id="whatsapp-float-btn">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.003 2.003a9.994 9.994 0 0 0-9.949 9.096 9.994 9.994 0 0 0 1.34 5.424L2 22l5.478-1.394A9.98 9.98 0 0 0 12 22c5.514 0 10-4.486 10-10 0-5.515-4.486-10-9.997-9.997zm0 18c-1.614 0-3.178-.44-4.542-1.27l-.322-.188-3.254.827.843-3.176-.208-.328A8.001 8.001 0 1 1 12 20.003z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
